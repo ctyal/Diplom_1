@@ -1,0 +1,26 @@
+# Виртуальные окружения и переменные
+.venv/
+venv/
+env/
+.env
+
+# Кэш Python и pytest
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.cache/
+
+# Настройки IDE и ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Отчёты Allure
+allure-report/
+allure-results/
+
+# Промежуточные файлы coverage
+.coverage
+.coverage.*
